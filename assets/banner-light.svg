@@ -13,11 +13,19 @@
       <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#EEF6FF" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="nameGradLight" x1="64" y1="70" x2="520" y2="130" gradientUnits="userSpaceOnUse">
+    <linearGradient id="nameGradLight" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#18122B"/>
-      <stop offset="70%" stop-color="#4C1D95"/>
-      <stop offset="100%" stop-color="#0369A1"/>
+      <stop offset="35%" stop-color="#4C1D95"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="65%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#18122B"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-540 0" to="540 0" dur="4s" repeatCount="indefinite"/>
     </linearGradient>
+    <clipPath id="typingClipLight">
+      <rect x="64" y="144" width="0" height="32">
+        <animate attributeName="width" values="0;590;590;0" keyTimes="0;0.45;0.9;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
     <linearGradient id="waveGradLight" x1="0" y1="220" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#9333EA" stop-opacity="0.55"/>
       <stop offset="50%" stop-color="#0284C7" stop-opacity="0.55"/>
@@ -68,7 +76,9 @@
   <text x="116" y="66" fill="#6D28D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6">FULL-STACK  •  AI  •  AUTOMATION</text>
 
   <text x="64" y="132" fill="url(#nameGradLight)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-1">Blen Nigussie</text>
-  <text x="64" y="166" fill="#334155" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16.5" font-weight="600">Software Developer @ Raras Technologies  •  AAU Software Engineering (AI)</text>
+  <g clip-path="url(#typingClipLight)">
+    <text x="64" y="166" fill="#334155" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16.5" font-weight="600">Software Developer @ Raras Technologies  •  AAU Software Engineering (AI)</text>
+  </g>
 
   <!-- Mini tech pills -->
   <rect x="64" y="188" width="60" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.35"/>
