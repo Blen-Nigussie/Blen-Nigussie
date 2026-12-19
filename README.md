@@ -218,7 +218,7 @@
   <a href="https://blennigussie.netlify.app/" target="_blank">
     <img src="./assets/portfolio.svg" width="36" height="36" alt="Portfolio" />
   </a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/blen-nigussie-0b4443318" target="_blank">
+  <a href="https://www.linkedin.com/in/blen-nigussie" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="36" height="36" alt="LinkedIn" />
   </a>&nbsp;&nbsp;
   <a href="https://github.com/Blen-Nigussie" target="_blank">
