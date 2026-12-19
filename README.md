@@ -1,6 +1,10 @@
 <p align="center">
   <a href="https://blennigussie.netlify.app/" target="_blank">
-    <img src="./assets/banner-v2.svg" alt="Blen Nigussie Banner" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-v2.svg" />
+      <img src="./assets/banner-v2.svg" alt="Blen Nigussie Banner" width="100%" />
+    </picture>
   </a>
 </p>
 
@@ -64,16 +68,32 @@
 ### 📊 GitHub Activity
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blen-Nigussie&theme=tokyonight" alt="Blen-Nigussie profile details" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blen-Nigussie&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blen-Nigussie&theme=tokyonight" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blen-Nigussie&theme=tokyonight" alt="Blen-Nigussie profile details" />
+  </picture>
 </p>
 
 <p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Blen-Nigussie&theme=tokyonight&hide_border=true" alt="Blen-Nigussie streak stats" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Blen-Nigussie&theme=default&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Blen-Nigussie&theme=tokyonight&hide_border=true" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Blen-Nigussie&theme=tokyonight&hide_border=true" alt="Blen-Nigussie streak stats" />
+  </picture>
 </p>
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=tokyonight" alt="Top Languages by Repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Blen-Nigussie&theme=tokyonight" alt="Top Languages by Commit" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=tokyonight" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=tokyonight" alt="Top Languages by Repo" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Blen-Nigussie&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Blen-Nigussie&theme=tokyonight" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Blen-Nigussie&theme=tokyonight" alt="Top Languages by Commit" />
+  </picture>
 </p>
 
 ---
