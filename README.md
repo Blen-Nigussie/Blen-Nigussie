@@ -1,66 +1,109 @@
-# 👋 Hi, I'm Blen Nigussie
+<p align="center">
+  <a href="https://blennigussie.netlify.app/" target="_blank">
+    <img src="./assets/banner-v2.svg" alt="Blen Nigussie Banner" width="100%" />
+  </a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A855F7&width=500&lines=Full-Stack+Developer+%7C+AI+%26+NLP;Software+Engineering+%40+AAU)](https://blennigussie.netlify.app/)
-
-**Software Engineering (AI Stream) @ Addis Ababa University** · Addis Ababa, Ethiopia  
-🌐 **[Explore my Portfolio](https://blennigussie.netlify.app/)**
+<p align="center">
+  <a href="https://blennigussie.netlify.app/" target="_blank">🌐 <strong>Portfolio</strong></a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/blen-nigussie-0b4443318" target="_blank">💼 <strong>LinkedIn</strong></a> &nbsp;•&nbsp;
+  <a href="https://t.me/BLUN1" target="_blank">✈️ <strong>Telegram</strong></a> &nbsp;•&nbsp;
+  <a href="https://www.instagram.com/yewbdar.8546104/" target="_blank">📸 <strong>Instagram</strong></a>
+</p>
 
 ---
 
 ### ✨ About Me
-- 💡 Building **full-stack web applications** and **applied AI / NLP systems**
-- 🎯 Focus areas: **Full-Stack Engineering · Applied AI / NLP · Clean Architecture**
-- 🛠️ Experience across enterprise ERP modules, Chrome extensions, Slack integrations, and research projects
-- 📫 Open to software engineering, full-stack, and AI/ML opportunities
 
-### 💼 Experience & Highlights
-- **Full-Stack Developer** — ERP modules (Angular, .NET), integrations, and print/reconciliation workflows
-- **AI & Research** — Applied NLP, coursework, and literature review projects
+| | |
+| :--- | :--- |
+| 💼 **Current Role** | **Software Developer @ Raras Technologies** — building full-stack enterprise web apps with **.NET** & **Angular**, and workflow automations with **n8n** |
+| 🎓 **Education** | **Software Engineering (AI Stream) @ Addis Ababa University** — studying **AI/ML**, **Python**, **Full-Stack Development**, and **UI/UX Design** |
+| 🛡️ **What Drives Me** | Turning complex real-world problems into fast web applications, automated workflows, and human-centered **ethical AI** solutions |
+| 🤝 **Open To** | Full-Stack Engineering, AI/ML & Automation collaborations, and impactful software products |
+
+---
+
+### 🚀 Featured Projects
+
+| Project | What It Does | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Ehete — GBV Reporting & Support** | Safety-first platform with a disguised survivor app, discreet escape tools, and a staff verification portal | `React` `Supabase` `Ethical AI` | [Live Demo](https://gbv-project.vercel.app/) |
+| **Story Teller** | Interactive platform for reading, listening to, and sharing stories | `React` `MongoDB` `Tailwind CSS` | [Live Demo](https://storytellerb.netlify.app/) |
+| **Enbla Recipe Sharing** | Web application for discovering, creating, and sharing recipes | `React` `REST API` `SCSS` | [Portfolio](https://blennigussie.netlify.app/#projects) |
+
+---
+
+### 🏆 Honors & Certifications
+- 🏅 **BRUH-Enat Women's Tech Innovation Hackathon 2026** — *ALX Ethiopia, UN Women Ethiopia, Enat Bank & MInT*  
+  Designed trauma-informed, survivor-centred digital protection solutions addressing gender-based violence using ethical AI.
+- 📜 **Data Analysis Fundamentals** — *Udacity · 5 Million Ethiopian Coders* ([Verify](https://www.udacity.com/certificate/e/9111cbca-4e64-11ef-bad1-ab50afd95bf3))
+- 📜 **Android Developer Fundamentals** — *Udacity · 5 Million Ethiopian Coders* ([Verify](https://www.udacity.com/certificate/e/a58e9b76-4d26-11ef-9a2b-3ba7a2363ff3))
+- 📜 **Programming Fundamentals** — *Udacity · 5 Million Ethiopian Coders* ([Verify](https://www.udacity.com/certificate/e/1a5c9ada-4b41-11ef-b306-dbc3f86c9872))
 
 ---
 
 ### ⚡ Tech Stack
 
-**Languages**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cs,kotlin,dart&perline=6" alt="Languages" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,angular,dotnet,nodejs,tailwind,figma&perline=6" alt="Frontend and Backend" />
+</p>
 
-**Frontend & Backend**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=sklearn,supabase,mongodb,postgres,git,vscode&perline=6" alt="AI, Databases and Tools" />
+</p>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-**AI / Data & Databases**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+> **Also building with:** `n8n` (Workflow Automation) · `NumPy` · `REST APIs`
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Blen-Nigussie&show_icons=true&theme=tokyonight&hide_border=true" alt="Blen-Nigussie GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blen-Nigussie&theme=tokyonight" alt="Blen-Nigussie profile details" />
+</p>
+
+<p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Blen-Nigussie&theme=tokyonight&hide_border=true" alt="Blen-Nigussie streak stats" />
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blen-Nigussie&layout=donut&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=tokyonight" alt="Top Languages by Repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Blen-Nigussie&theme=tokyonight" alt="Top Languages by Commit" />
 </p>
 
 ---
 
-### 🔗 Connect With Me
+### 🌱 Currently Exploring
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://blennigussie.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Blen-Nigussie)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/blen-nigussie-0b4443318)
+🤖 **AI & Machine Learning** · ⚡ **n8n Workflow Automation** · 🧩 **Scalable .NET + Angular Systems** · 🛡️ **Ethical Safety Tech**
+
+---
+
+### 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/blen-nigussie-0b4443318" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42" height="42" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/Blen-Nigussie" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="42" height="42" alt="GitHub" />
+  </a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/yewbdar.8546104/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" width="42" height="42" alt="Instagram" />
+  </a>&nbsp;&nbsp;
+  <a href="https://t.me/BLUN1" target="_blank">
+    <img src="./assets/telegram.svg" width="42" height="42" alt="Telegram" />
+  </a>&nbsp;&nbsp;
+  <a href="https://blennigussie.netlify.app/" target="_blank">
+    <img src="./assets/portfolio.svg" width="42" height="42" alt="Portfolio" />
+  </a>
+</p>
+
+---
+
+✨ *Turning ideas into impactful software.* ✨
