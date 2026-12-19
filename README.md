@@ -29,7 +29,11 @@
 ## About Me
 
 <p align="center">
-  <img src="./assets/about-card.svg" alt="About Blen Nigussie — Role, Education, Interests, Focus, Open To" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-card-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-card.svg" />
+    <img src="./assets/about-card.svg" alt="About Blen Nigussie — Role, Education, Interests, Focus, Open To" width="100%" />
+  </picture>
 </p>
 
 <br />
@@ -37,7 +41,11 @@
 ## Technical Skills & Expertise
 
 <p align="center">
-  <img src="./assets/skills-grid.svg" alt="Technical Skills: Frontend, Backend, Languages, AI & ML, Automation, Databases & Tools" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills-grid-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-grid.svg" />
+    <img src="./assets/skills-grid.svg" alt="Technical Skills: Frontend, Backend, Languages, AI & ML, Automation, Databases & Tools" width="100%" />
+  </picture>
 </p>
 
 <br />
@@ -48,7 +56,11 @@
   <tr>
     <td width="25%" valign="top">
       <a href="https://gbv-project.vercel.app/" target="_blank">
-        <img src="./assets/projects/ehete-icon.svg" alt="Ehete" width="100%" height="88" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/ehete-icon-light.svg" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/ehete-icon.svg" />
+          <img src="./assets/projects/ehete-icon.svg" alt="Ehete" width="100%" height="88" />
+        </picture>
       </a>
       <br /><br />
       <strong>Ehete</strong><br />
@@ -60,7 +72,11 @@
     </td>
     <td width="25%" valign="top">
       <a href="https://github.com/Blen-Nigussie/EMS-Net" target="_blank">
-        <img src="./assets/projects/ems-icon.svg" alt="EMS" width="100%" height="88" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/ems-icon-light.svg" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/ems-icon.svg" />
+          <img src="./assets/projects/ems-icon.svg" alt="EMS" width="100%" height="88" />
+        </picture>
       </a>
       <br /><br />
       <strong>EMS</strong><br />
@@ -72,7 +88,11 @@
     </td>
     <td width="25%" valign="top">
       <a href="https://github.com/Blen-Nigussie/Recipe-sharing-app" target="_blank">
-        <img src="./assets/projects/enbla-icon.svg" alt="Enbla" width="100%" height="88" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/enbla-icon-light.svg" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/enbla-icon.svg" />
+          <img src="./assets/projects/enbla-icon.svg" alt="Enbla" width="100%" height="88" />
+        </picture>
       </a>
       <br /><br />
       <strong>Enbla</strong><br />
@@ -83,7 +103,11 @@
     </td>
     <td width="25%" valign="top">
       <a href="https://github.com/Blen-Nigussie/think-tank-backend" target="_blank">
-        <img src="./assets/projects/thinktank-icon.svg" alt="ThinkTank" width="100%" height="88" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/thinktank-icon-light.svg" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/thinktank-icon.svg" />
+          <img src="./assets/projects/thinktank-icon.svg" alt="ThinkTank" width="100%" height="88" />
+        </picture>
       </a>
       <br /><br />
       <strong>ThinkTank</strong><br />
