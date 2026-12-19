@@ -28,82 +28,17 @@
 
 ## About Me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Current Role</strong><br />
-      Software Developer at <strong>Raras Technologies</strong>, building and maintaining full-stack applications with <code>.NET</code> and <code>Angular</code>, alongside workflow automations in <code>n8n</code>.</p>
-      <p><strong>Education</strong><br />
-      5th-Year <strong>Software Engineering (AI Stream)</strong> student at <strong>Addis Ababa University</strong>, focusing on software architecture, artificial intelligence, and human-centered design.</p>
-      <p><strong>Technical Interests</strong><br />
-      Full-stack web systems, applied machine learning, ethical AI, RESTful API design, and business process automation.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>What Drives Me</strong><br />
-      Transforming complex real-world problems into practical, reliable software solutions, intelligent applications, and streamlined automated workflows.</p>
-      <p><strong>Current Focus</strong><br />
-      Delivering production-grade enterprise modules at Raras Technologies while advancing AI &amp; Python coursework and independent research at AAU.</p>
-      <p><strong>Open to Opportunities</strong><br />
-      Open to Software Engineering, Full-Stack Development, AI/ML, and Workflow Automation collaborations and impactful product teams.</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/about-card.svg" alt="About Blen Nigussie — Role, Education, Interests, Focus, Open To" width="100%" />
+</p>
 
 <br />
 
 ## Technical Skills & Expertise
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>Frontend</strong><br /><br />
-      <img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Angular-18181B?style=flat-square&logo=angular&logoColor=DD0031" alt="Angular" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
-    </td>
-    <td width="33%" valign="top">
-      <strong>Backend &amp; Automation</strong><br /><br />
-      <img src="https://img.shields.io/badge/.NET-18181B?style=flat-square&logo=dotnet&logoColor=A78BFA" alt=".NET" />
-      <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-      <img src="https://img.shields.io/badge/REST_APIs-18181B?style=flat-square&logo=fastapi&logoColor=7DD3FC" alt="REST APIs" />
-      <img src="https://img.shields.io/badge/n8n-18181B?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" />
-    </td>
-    <td width="34%" valign="top">
-      <strong>Languages</strong><br /><br />
-      <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-      <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=csharp&logoColor=239120" alt="C#" />
-      <img src="https://img.shields.io/badge/Kotlin-18181B?style=flat-square&logo=kotlin&logoColor=A78BFA" alt="Kotlin" />
-      <img src="https://img.shields.io/badge/Dart-18181B?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart" />
-      <img src="https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=F8FAFC" alt="Java" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>AI &amp; Machine Learning</strong><br /><br />
-      <img src="https://img.shields.io/badge/scikit--learn-18181B?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
-      <img src="https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy&logoColor=60A5FA" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Applied_AI-18181B?style=flat-square" alt="Applied AI" />
-    </td>
-    <td valign="top">
-      <strong>Databases</strong><br /><br />
-      <img src="https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-      <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-    </td>
-    <td valign="top">
-      <strong>Tools &amp; Mobile</strong><br /><br />
-      <img src="https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=F8FAFC" alt="GitHub" />
-      <img src="https://img.shields.io/badge/VS_Code-18181B?style=flat-square&logo=visualstudiocode&logoColor=3B82F6" alt="VS Code" />
-      <img src="https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
-      <img src="https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/skills-grid.svg" alt="Technical Skills: Frontend, Backend, Languages, AI & ML, Automation, Databases & Tools" width="100%" />
+</p>
 
 <br />
 
@@ -111,53 +46,52 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="25%" valign="top">
       <a href="https://gbv-project.vercel.app/" target="_blank">
-        <img src="./assets/projects/ehete-preview.svg" alt="Ehete — GBV Reporting &amp; Support Preview" width="100%" />
+        <img src="./assets/projects/ehete-icon.svg" alt="Ehete" width="100%" height="88" />
       </a>
       <br /><br />
-      <strong>Ehete — GBV Reporting &amp; Support</strong> &nbsp;&middot;&nbsp; <code>Live</code>
-      <p>Safety-first platform for reporting gender-based violence and connecting survivors with verified support. Features a disguised survivor app with discreet escape tools, a staff verification portal, and a Supabase backend.</p>
-      <p><code>TypeScript</code> &nbsp;<code>React</code> &nbsp;<code>Supabase</code> &nbsp;<code>Ethical AI</code></p>
-      <p>
-        <a href="https://github.com/Blen-Nigussie/GVB_PROJ" target="_blank">Repository</a>
-        &nbsp;&middot;&nbsp;
-        <a href="https://gbv-project.vercel.app/" target="_blank">Live Demo</a>
-      </p>
+      <strong>Ehete</strong><br />
+      <code>Live</code><br /><br />
+      <sub>Safety-first GBV reporting &amp; survivor support platform with discreet escape tools and staff portal.</sub><br /><br />
+      <sub><code>TypeScript</code> <code>React</code> <code>Supabase</code></sub><br /><br />
+      <a href="https://github.com/Blen-Nigussie/GVB_PROJ" target="_blank">Code</a> &middot;
+      <a href="https://gbv-project.vercel.app/" target="_blank">Live</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="25%" valign="top">
+      <a href="https://github.com/Blen-Nigussie/EMS-Net" target="_blank">
+        <img src="./assets/projects/ems-icon.svg" alt="EMS" width="100%" height="88" />
+      </a>
+      <br /><br />
+      <strong>EMS</strong><br />
+      <code>Full-Stack</code><br /><br />
+      <sub>Enterprise management system with a modular C# / .NET backend and Angular frontend.</sub><br /><br />
+      <sub><code>C#</code> <code>.NET</code> <code>Angular</code></sub><br /><br />
+      <a href="https://github.com/Blen-Nigussie/EMS-Net" target="_blank">API</a> &middot;
+      <a href="https://github.com/Blen-Nigussie/EMS" target="_blank">UI</a>
+    </td>
+    <td width="25%" valign="top">
       <a href="https://github.com/Blen-Nigussie/Recipe-sharing-app" target="_blank">
-        <img src="./assets/projects/enbla-preview.png" alt="Enbla — Recipe Sharing Platform Preview" width="100%" />
+        <img src="./assets/projects/enbla-icon.svg" alt="Enbla" width="100%" height="88" />
       </a>
       <br /><br />
-      <strong>Enbla — Recipe Sharing Platform</strong> &nbsp;&middot;&nbsp; <code>Completed</code>
-      <p>Full-stack web application enabling users to discover, publish, and share recipes through a clean, responsive React interface backed by RESTful APIs.</p>
-      <p><code>React</code> &nbsp;<code>JavaScript</code> &nbsp;<code>REST API</code> &nbsp;<code>SCSS</code></p>
-      <p>
-        <a href="https://github.com/Blen-Nigussie/Recipe-sharing-app" target="_blank">Repository</a>
-      </p>
+      <strong>Enbla</strong><br />
+      <code>Completed</code><br /><br />
+      <sub>Recipe sharing web application for discovering, publishing, and sharing recipes via REST APIs.</sub><br /><br />
+      <sub><code>React</code> <code>JS</code> <code>REST API</code></sub><br /><br />
+      <a href="https://github.com/Blen-Nigussie/Recipe-sharing-app" target="_blank">Code</a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>EMS — Enterprise Management System</strong> &nbsp;&middot;&nbsp; <code>Full-Stack</code>
-      <p>Enterprise management platform pairing a C# / .NET backend with a TypeScript / Angular frontend, structured around modular domain services, clean API integration, and maintainable architecture.</p>
-      <p><code>C#</code> &nbsp;<code>.NET</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Angular</code></p>
-      <p>
-        <a href="https://github.com/Blen-Nigussie/EMS-Net" target="_blank">Backend Repo</a>
-        &nbsp;&middot;&nbsp;
-        <a href="https://github.com/Blen-Nigussie/EMS" target="_blank">Frontend Repo</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>ThinkTank — Innovation Idea Submission</strong> &nbsp;&middot;&nbsp; <code>Multi-Platform</code>
-      <p>Multi-platform application for submitting and managing innovation ideas, spanning a TypeScript backend service and cross-platform mobile clients built with Flutter and Kotlin.</p>
-      <p><code>TypeScript</code> &nbsp;<code>Node.js</code> &nbsp;<code>Dart / Flutter</code> &nbsp;<code>Kotlin</code></p>
-      <p>
-        <a href="https://github.com/Blen-Nigussie/think-tank-backend" target="_blank">Backend Repo</a>
-        &nbsp;&middot;&nbsp;
-        <a href="https://github.com/Blen-Nigussie/think_tank_flutter" target="_blank">Mobile Repo</a>
-      </p>
+    <td width="25%" valign="top">
+      <a href="https://github.com/Blen-Nigussie/think-tank-backend" target="_blank">
+        <img src="./assets/projects/thinktank-icon.svg" alt="ThinkTank" width="100%" height="88" />
+      </a>
+      <br /><br />
+      <strong>ThinkTank</strong><br />
+      <code>Multi-Platform</code><br /><br />
+      <sub>Innovation idea submission platform spanning a TypeScript API and Flutter / Kotlin clients.</sub><br /><br />
+      <sub><code>TS</code> <code>Flutter</code> <code>Kotlin</code></sub><br /><br />
+      <a href="https://github.com/Blen-Nigussie/think-tank-backend" target="_blank">API</a> &middot;
+      <a href="https://github.com/Blen-Nigussie/think_tank_flutter" target="_blank">App</a>
     </td>
   </tr>
 </table>
