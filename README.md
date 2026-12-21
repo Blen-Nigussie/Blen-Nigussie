@@ -126,8 +126,15 @@
 
 <table>
   <tr>
-    <td width="24%" valign="top"><strong>Jun 2026 – Present</strong><br /><sub>Current Role</sub></td>
+    <td width="24%" valign="top"><strong>Dec 2026</strong><br /><sub>Hackathon</sub></td>
     <td width="76%" valign="top">
+      <strong>BRUH-Enat Women's Tech Innovation Hackathon</strong> — <em>ALX Ethiopia, UN Women, Enat Bank &amp; MInT</em><br />
+      Designed trauma-informed, survivor-centred digital protection solutions addressing gender-based violence in Ethiopia using ethical AI.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Jun 2026 – Present</strong><br /><sub>Current Role</sub></td>
+    <td valign="top">
       <strong>Software Developer — Raras Technologies</strong><br />
       Developing and maintaining enterprise full-stack applications using <code>.NET</code> and <code>Angular</code>, and designing workflow automations with <code>n8n</code> to streamline business operations.
     </td>
@@ -137,13 +144,6 @@
     <td valign="top">
       <strong>B.Sc. in Software Engineering (AI Stream) — Addis Ababa University</strong><br />
       Focused on Artificial Intelligence &amp; Machine Learning, Python programming, full-stack web development, UI/UX design in Figma, and software architecture.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Dec 2026</strong><br /><sub>Hackathon</sub></td>
-    <td valign="top">
-      <strong>BRUH-Enat Women's Tech Innovation Hackathon</strong> — <em>ALX Ethiopia, UN Women, Enat Bank &amp; MInT</em><br />
-      Designed trauma-informed, survivor-centred digital protection solutions addressing gender-based violence in Ethiopia using ethical AI.
     </td>
   </tr>
   <tr>
@@ -184,25 +184,25 @@
 
 ## GitHub Statistics & Activity
 
-<p align="left">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blen-Nigussie&theme=default" />
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blen-Nigussie&theme=tokyonight" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blen-Nigussie&theme=tokyonight" alt="Blen-Nigussie profile details" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blen-Nigussie&theme=tokyonight" alt="Blen Nigussie — contributions in the last year" width="100%" />
   </picture>
 </p>
 
-<p align="left">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Blen-Nigussie&theme=default&hide_border=true" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Blen-Nigussie&theme=tokyonight&hide_border=true" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Blen-Nigussie&theme=tokyonight&hide_border=true" alt="Blen-Nigussie streak stats" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Blen-Nigussie&theme=default&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Blen-Nigussie&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+    <img src="https://streak-stats.demolab.com/?user=Blen-Nigussie&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Contribution streak" height="190" />
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=default" />
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=tokyonight" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=tokyonight" alt="Top Languages by Repo" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=tokyonight" alt="Top languages by repo" height="190" />
   </picture>
 </p>
 
