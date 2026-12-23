@@ -54,7 +54,7 @@
 
 <table>
   <tr>
-    <td width="25%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://gbv-project.vercel.app/" target="_blank">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/ehete-icon-light.svg" />
@@ -70,7 +70,7 @@
       <a href="https://github.com/Blen-Nigussie/GVB_PROJ" target="_blank">Code</a> &middot;
       <a href="https://gbv-project.vercel.app/" target="_blank">Live</a>
     </td>
-    <td width="25%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Blen-Nigussie/EMS-Net" target="_blank">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/ems-icon-light.svg" />
@@ -86,7 +86,9 @@
       <a href="https://github.com/Blen-Nigussie/EMS-Net" target="_blank">API</a> &middot;
       <a href="https://github.com/Blen-Nigussie/EMS" target="_blank">UI</a>
     </td>
-    <td width="25%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/Blen-Nigussie/Recipe-sharing-app" target="_blank">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/enbla-icon-light.svg" />
@@ -101,7 +103,7 @@
       <sub><code>React</code> <code>JS</code> <code>REST API</code></sub><br /><br />
       <a href="https://github.com/Blen-Nigussie/Recipe-sharing-app" target="_blank">Code</a>
     </td>
-    <td width="25%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Blen-Nigussie/think-tank-backend" target="_blank">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/thinktank-icon-light.svg" />
