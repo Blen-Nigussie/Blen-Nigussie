@@ -204,9 +204,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Blen-Nigussie&layout=pie&langs_count=10&hide=cmake&card_width=445&theme=default&hide_border=true" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Blen-Nigussie&layout=pie&langs_count=10&hide=cmake&card_width=445&theme=tokyonight&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blen-Nigussie&layout=pie&langs_count=10&hide=cmake&card_width=445&theme=tokyonight&hide_border=true" alt="Top 10 languages" width="495" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=tokyonight" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Blen-Nigussie&theme=tokyonight" alt="Top languages" width="495" />
   </picture>
 </p>
 
