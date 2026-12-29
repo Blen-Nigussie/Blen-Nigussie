@@ -1,0 +1,36 @@
+name: Update language card
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate-languages.mjs
+      - .github/workflows/languages.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: language-card
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/generate-languages.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the card changed
+        run: |
+          git add assets/languages-dark.svg assets/languages-light.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update language card'
+          git pull --rebase
+          git push
